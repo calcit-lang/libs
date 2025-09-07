@@ -26,7 +26,7 @@ jobs:
         flags: '-avzr --progress'
         options: ''
         ssh_options: ''
-        src: 'base.json'
+        src: 'base.cirru'
         dest: 'rsync-user@tiye.me:/web-assets/repo/${{ github.repository }}/'
 
     - name: Display status from deploy
