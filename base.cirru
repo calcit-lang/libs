@@ -120,3 +120,8 @@
       :category $ #{} :boilerplate
       :repository |https://github.com/calcit-lang/dylib-workflow
       :description "|boilerplate create Rust binding"
+    {}
+      :package-name |genai
+      :category $ #{} :ai
+      :repository |https://github.com/Memkits/genai.calcit
+      :description "|Calcit binding for js genai(Gemini)"
