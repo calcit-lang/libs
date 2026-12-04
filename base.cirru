@@ -1,22 +1,14 @@
 {}
-  :description "|This JSON lists recommanded libraries for Calcit langauge"
+  :description "|This JSON lists recommended libraries for Calcit language"
   :libraries $ []
     {}
       :package-name |calcit.std
       :category $ #{} :core
       :repository |https://github.com/calcit-lang/calcit.std
     {}
-      :package-name |calcit-test
-      :category $ #{} :core
-      :repository |https://github.com/calcit-lang/calcit-test
-    {}
       :package-name |memof
       :category $ #{} :core
       :repository |https://github.com/calcit-lang/memof
-    {}
-      :package-name |lilac
-      :category $ #{} :core
-      :repository |https://github.com/calcit-lang/lilac
     {}
       :package-name |recollect
       :category $ #{} :core
@@ -44,12 +36,7 @@
       :repository |https://github.com/calcit-lang/calcit-wss
       :description "|WebSocket Server binding"
     {}
-      :package-name |calcit-json
-      :category $ #{} :binding
-      :repository |https://github.com/calcit-lang/calcit-json
-      :description "|Calcit JSON binding"
-    {}
-      :package-name |calcit-json
+      :package-name |calcit-clipboard
       :category $ #{} :binding
       :repository |https://github.com/calcit-lang/calcit-clipboard
       :description "|Calcit Clipboard binding"
@@ -72,7 +59,7 @@
       :package-name |calcit-fswatch
       :category $ #{} :binding
       :repository |https://github.com/calcit-lang/calcit-fswatch
-      :description "|HTTP Fetch client for Calcit"
+      :description "|File system watcher binding for Calcit"
 
     {}
       :package-name |respo.calcit
