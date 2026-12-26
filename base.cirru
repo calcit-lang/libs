@@ -24,6 +24,16 @@
       :category $ #{} :core
       :repository |https://github.com/calcit-lang/bisection-key
       :description "|Order keys generating algorithm. Similar to fractional indexing."
+    {}
+      :package-name |calcit.web
+      :category $ #{} :web :wasi
+      :repository |https://github.com/calcit-lang/calcit.web
+      :description "|Pure Static-Core WASI HTTP router, middleware, Argon2id/JWT/ChaCha20-Poly1305 auth, and cron framework"
+    {}
+      :package-name |unionid.calcit
+      :category $ #{} :database :wasi
+      :repository |https://github.com/calcit-lang/unionid.calcit
+      :description "|Typed Static-Core client for the unionid ADT database HTTP v1 protocol"
 
     {}
       :package-name |calcit-regex
@@ -60,6 +70,11 @@
       :category $ #{} :binding
       :repository |https://github.com/calcit-lang/calcit-fswatch
       :description "|File system watcher binding for Calcit"
+    {}
+      :package-name |calcit_wasmtime
+      :category $ #{} :binding :wasi
+      :repository |https://github.com/calcit-lang/calcit_wasmtime
+      :description "|Optional Wasmtime WASI Component host plugin for Native Calcit"
 
     {}
       :package-name |respo.calcit
@@ -107,6 +122,11 @@
       :category $ #{} :boilerplate
       :repository |https://github.com/calcit-lang/dylib-workflow
       :description "|boilerplate create Rust binding"
+    {}
+      :package-name |wasi-web-workflow
+      :category $ #{} :boilerplate :wasi
+      :repository |https://github.com/calcit-lang/wasi-web-workflow
+      :description "|Reference WASI HTTP 0.2 + Auth + Cron + unionid ADT backend template (Spin / Wasmtime)"
     {}
       :package-name |genai
       :category $ #{} :ai
